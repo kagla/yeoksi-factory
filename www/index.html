@@ -6,8 +6,12 @@
 <title>미래정밀</title>
 <meta name="description" content="도면을 받아 금속과 플라스틱 부품을 한 개부터 만드는 공장, 미래정밀입니다.">
 <meta name="theme-color" content="#e6eeea">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gugi&display=swap">
+<!-- 화면에 쓰는 글자만 담은 작은 글꼴. 여기에 없는 글자는 아래 인터넷 글꼴에서 불러온다. -->
+<link rel="preload" href="fonts/title.woff2?v=434f7b2c" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/body.woff2?v=906dc102" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gugi&display=swap" media="print">
+<script>addEventListener('load', function () { setTimeout(function () { document.querySelectorAll('link[media=print]').forEach(function (l) { l.media = 'all'; }); }, 0); });</script>
 <link rel="stylesheet" href="style.css">
 <script>
 // 3D를 그릴 수 있고 데이터 절약을 켜지 않은 기기에서만 3D를 쓴다. 나머지는 사진을 보여준다.
